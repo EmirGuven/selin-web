@@ -8319,3 +8319,6 @@ html.is-locked {
     padding: 3rem 0 2.4rem;
   }
 }
+
+.nh__cta--dt img { display: block; }
+.nh__panel-foot .nh__cta + .nh__cta { margin-top: 0.5rem; }

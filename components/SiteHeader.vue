@@ -164,6 +164,7 @@ function truncate(text: string, max = 50): string {
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             {{ headerCtaLabel }}
           </AppSmartLink>
+          <a href="https://www.doktortakvimi.com/profil/selin-asya-bagci-2" target="_blank" rel="noopener nofollow" class="nh__cta nh__cta--dt"><img src="/images/doktortakvimi.png" alt="" width="18" height="18" />Randevu Al</a>
           <button class="nh__burger" @click="isOpen = !isOpen" :aria-expanded="isOpen" aria-label="Menü">
             <span class="nh__burger-line" :class="{ 'nh__burger-line--top-open': isOpen }"></span>
             <span class="nh__burger-line" :class="{ 'nh__burger-line--mid-open': isOpen }"></span>
@@ -222,6 +223,7 @@ function truncate(text: string, max = 50): string {
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
                 {{ headerCtaLabel }}
               </AppSmartLink>
+              <a href="https://www.doktortakvimi.com/profil/selin-asya-bagci-2" target="_blank" rel="noopener nofollow" class="nh__cta nh__cta--full"><img src="/images/doktortakvimi.png" alt="" width="18" height="18" />Randevu Al</a>
               <a :href="`tel:${phone}`" class="nh__panel-tel">{{ phoneDisplay }}</a>
               <div class="nh__panel-socials">
                 <a v-if="instagram" :href="instagram" target="_blank" rel="noreferrer">Instagram</a>

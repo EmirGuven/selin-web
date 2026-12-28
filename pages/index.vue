@@ -79,6 +79,10 @@ const heroImages = computed(() => {
 
   return images.length ? images : [heroBackgroundImage.value]
 })
+// Paylaşım önizlemesi: ana sayfa banner'ının ilk görseli (yüklenen görseller göreli yol olabilir)
+const shareImage = computed(() => new URL(heroImages.value[0], siteMeta.url).href)
+useSeoMeta({ ogImage: shareImage, twitterImage: shareImage })
+
 const activeHeroImageIndex = ref(0)
 const activeHeroImage = computed(() => heroImages.value[activeHeroImageIndex.value] || heroBackgroundImage.value)
 let heroImageTimer: ReturnType<typeof window.setInterval> | undefined
@@ -354,6 +358,7 @@ function resolveHomepageServiceSvg(icon?: string, slug?: string) {
           >
             {{ cta.secondaryLabel }}
           </AppSmartLink>
+          <a href="https://www.doktortakvimi.com/profil/selin-asya-bagci-2" target="_blank" rel="noopener nofollow" class="hp-btn hp-btn--gold">Doktortakvimi'nden Randevu Al</a>
         </div>
       </div>
     </section>
